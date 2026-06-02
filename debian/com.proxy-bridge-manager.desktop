@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Proxy Bridge Manager
+Name[zh_CN]=代理桥接管理器
+GenericName=Proxy Manager
+GenericName[zh_CN]=代理管理器
+Comment=Bridge proxy traffic from VM to host
+Comment[zh_CN]=将虚拟机代理流量桥接到宿主机
+Exec=/usr/bin/proxy-bridge-manager-gtk4
+Icon=proxy-bridge-manager
+Terminal=false
+Type=Application
+StartupWMClass=com.proxy-bridge-manager
+Categories=Network;Settings;
+Keywords=proxy;network;bridge;

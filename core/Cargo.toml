@@ -1,0 +1,8 @@
+[package]
+name = "proxy-bridge-core"
+version = "0.1.0"
+edition = "2021"
+authors = ["Stud-MuYi <Stud-MuYi@users.noreply.github.com>"]
+description = "Core proxy management logic for Proxy Bridge Manager"
+license = "MIT"
+repository = "https://github.com/Stud-MuYi/proxy-bridge-manager"

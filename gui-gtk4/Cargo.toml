@@ -1,0 +1,31 @@
+[package]
+name = "gui-gtk4"
+version = "0.1.0"
+edition = "2021"
+authors = ["Stud-MuYi <Stud-MuYi@users.noreply.github.com>"]
+description = "GTK4 frontend for Proxy Bridge Manager"
+license = "MIT"
+repository = "https://github.com/Stud-MuYi/proxy-bridge-manager"
+
+[[bin]]
+name = "proxy-bridge-manager-gtk4"
+path = "src/main.rs"
+
+[dependencies]
+proxy-bridge-core = { path = "../core" }
+gtk = { package = "gtk4", version = "0.9" }
+glib = { package = "glib", version = "0.20" }
+
+[package.metadata.deb]
+maintainer = "Stud-MuYi"
+extended-description = "GUI tool to bridge Ubuntu VM proxy traffic to host proxy client (GTK4)"
+section = "net"
+priority = "optional"
+assets = [
+    ["target/release/proxy-bridge-manager-gtk4", "usr/bin/", "755"],
+    ["../debian/proxy-helper.sh", "usr/lib/proxy-bridge-manager/", "755"],
+    ["../debian/com.proxy-bridge-manager.desktop", "usr/share/applications/", "644"],
+    ["../debian/com.proxy-bridge-manager.policy", "usr/share/polkit-1/actions/", "644"],
+    ["../icons/proxy-bridge-manager.svg", "usr/share/icons/hicolor/scalable/apps/", "644"],
+]
+conf-files = []

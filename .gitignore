@@ -1,0 +1,14 @@
+/target/
+**/*.rs.bk
+
+# Editors
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.kate-swp
+
+# OS
+.DS_Store
+Thumbs.db

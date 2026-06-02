@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c71d8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- GNOME-style circle background -->
+  <circle cx="64" cy="64" r="60" fill="url(#bg)"/>
+
+  <!-- Left arrow (inbound) -->
+  <path d="M 24 64 L 52 64" stroke="#ffffff" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <polygon points="46,54 56,64 46,74" fill="#ffffff"/>
+
+  <!-- Right arrow (inbound) -->
+  <path d="M 104 64 L 76 64" stroke="#ffffff" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <polygon points="82,54 72,64 82,74" fill="#ffffff"/>
+
+  <!-- Center diamond (bridge node) -->
+  <rect x="56" y="56" width="16" height="16" rx="2" ry="2"
+        transform="rotate(45 64 64)" fill="#ffffff" opacity="0.9"/>
+
+  <!-- Top arc (network) -->
+  <path d="M 40 40 Q 64 24 88 40" fill="none" stroke="#ffffff" stroke-width="3"
+        stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Bottom arc (network) -->
+  <path d="M 40 88 Q 64 104 88 88" fill="none" stroke="#ffffff" stroke-width="3"
+        stroke-linecap="round" opacity="0.6"/>
+</svg>
